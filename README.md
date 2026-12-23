@@ -1,4 +1,4 @@
-# Hi, I'm Keyn Ngirinhuti 👋
+# Hi, I'm Keyn Ngirinshuti 👋
 
 **Aspiring Software Engineer | Building practical software solutions | Rwanda 🇷🇼**
 
